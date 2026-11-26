@@ -1,16 +1,21 @@
 ## Hi there 👋
 
-<!--
-**LuisGPaiva/LuisGPaiva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Olá, eu sou o Luis Guilherme Paiva
 
-Here are some ideas to get you started:
+Estudante de **Análise e Desenvolvimento de Sistemas** e **Suporte Técnico** na Positivo S+ (Grupo Marista). Atuo com infraestrutura, redes, administração de domínios, automação e suporte técnico N1/N2, desenvolvendo também projetos práticos voltados para web e sistemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tecnologias e Ferramentas
+- **Desenvolvimento Web:** HTML5, CSS3, JavaScript, PHP
+- **Linguagens & Dados:** Python, SQL, MySQL
+- **Infraestrutura & Cloud:** Microsoft Azure, Cisco AnyConnect, Administração de Redes e Domínios, Linux
+- **Ferramentas & Metodologias:** Git, GitHub, Scrum, Open Journal Systems (OJS)
+
+#### Experiência e Formação
+- **Técnico de Suporte Operacional** — Positivo S+ / Grupo Marista *(2024 – Atual)*
+- **Assistente de TI** — Future Publishers Group *(2021 – 2023)*
+- **Análise e Desenvolvimento de Sistemas** — Cursando *(formação anterior parcial em Ciência da Computação)*
+
+#### Contato e Links
+- **Portfólio:** [paiva-sites.netlify.app](https://paiva-sites.netlify.app/)
+- **LinkedIn:** [linkedin.com/in/luis-paiva-a766281bb](https://www.linkedin.com/in/luis-paiva-a766281bb)
+- **E-mail:** luispaivadev@gmail.com
